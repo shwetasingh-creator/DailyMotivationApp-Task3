@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DailyMotivationApp</string>
+    <string name="daily_motivation">Daily Motivation</string>
+    <string name="your_daily_motivation_quote_will_appear_here">Your daily motivation quote will appear here...</string>
+    <string name="author">- Author</string>
+    <string name="get_new_quote">Get New Quote</string>
+</resources>
